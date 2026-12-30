@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cybersecurity Log Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Cybersecurity Log Analyzer</h1>
+    <p>Security Monitoring Dashboard</p>
+</header>
+
+<main>
+    <section class="cards">
+        <div class="card">
+            <h3>Total Login Attempts</h3>
+            <p id="total">0</p>
+        </div>
+        <div class="card">
+            <h3>Failed Logins</h3>
+            <p id="failed">0</p>
+        </div>
+        <div class="card">
+            <h3>Security Alerts</h3>
+            <p id="alerts">0</p>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Login Activity</h2>
+        <button onclick="analyzeLogs()">Analyze Logs</button>
+        <div id="results">Click Analyze Logs to start.</div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
